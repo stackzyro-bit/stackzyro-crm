@@ -1,3 +1,5 @@
-# STACKZYRO CRM – Netlify Single Page Application (SPA) Routing Rule
-# Ensures direct navigation to /leads, /proposals, /settings, /attendance, etc. works without 404s
-/*    /index.html   200
+# STACKZYRO CRM – Netlify routing
+# 1) Proxy API calls to the Cloudflare-hosted backend (Cloudflare Tunnel).
+# 2) SPA fallback so direct navigation to /leads, /proposals, /settings, etc. works.
+/api/*  https://perl-crops-adapters-ind.z1.trycloudflare.com/api/:splat  200
+/*      /index.html   200

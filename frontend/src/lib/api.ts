@@ -1,4 +1,6 @@
-const RAW_API_BASE = import.meta.env.VITE_API_BASE_URL || "/api";
+// Production builds always use the same-origin /api path. Netlify proxies /api/*
+// to the Cloudflare-hosted backend (see netlify.toml). Local dev uses the Vite proxy.
+const RAW_API_BASE = import.meta.env.DEV ? import.meta.env.VITE_API_BASE_URL || "/api" : "/api";
 const API_BASE = RAW_API_BASE.endsWith("/") ? RAW_API_BASE.slice(0, -1) : RAW_API_BASE;
 const TOKEN_KEY = "stackzyro.token";
 
