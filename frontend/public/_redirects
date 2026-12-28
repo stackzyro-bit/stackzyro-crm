@@ -1,5 +1,5 @@
 # STACKZYRO CRM – Netlify routing
 # 1) Proxy API calls to the Cloudflare-hosted backend (Cloudflare Tunnel).
 # 2) SPA fallback so direct navigation to /leads, /proposals, /settings, etc. works.
-/api/*  https://pvc-cornwall-eyes-urw.trycloudflare.com/api/:splat  200
+/api/*  https://fuylv-103-177-253-48.run.pinggy-free.link/api/:splat  200
 /*      /index.html   200
