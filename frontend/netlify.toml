@@ -6,7 +6,7 @@
 # Keep this rule before the SPA catch-all and update the host when the tunnel changes.
 [[redirects]]
   from = "/api/*"
-  to = "https://fuylv-103-177-253-48.run.pinggy-free.link/api/:splat"
+  to = "https://exit-negotiations-wish-opinion.trycloudflare.com/api/:splat"
   status = 200
   force = true
 
